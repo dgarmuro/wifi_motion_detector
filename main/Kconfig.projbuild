@@ -1,0 +1,14 @@
+menu "Wifi config"
+
+    config ESP_WIFI_SSID
+        string "WiFi SSID"
+        default "MOVISTAR-WIFI6-B7B8"
+        help
+            SSID (network name) for the example to connect to.
+
+    config ESP_WIFI_PASSWORD
+        string "WiFi Password"
+        default "9EupMVuMEssH9J3K4n4i"
+        help
+            WiFi password (WPA or WPA2) for the example to use.
+endmenu
